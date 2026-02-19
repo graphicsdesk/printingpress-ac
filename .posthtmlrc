@@ -7,12 +7,249 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "Since its founding in 1877, the Columbia Daily Spectator has been in print—and since 1991, Kevin Ednie, director of operations at Stellar Printing Inc., has been the one printing it."
+          },
+          {
+            "type": "text",
+            "value": "The process starts with Spectator’s editors, layout, and copy team assembling a print edition from Wednesday evening through the early hours of Thursday morning. By Thursday evening, a truck delivers 1,200 printed copies to Spectator’s office, which are distributed across Columbia’s campus and the surrounding neighborhood every Friday. Spectrum traveled to Stellar Printing’s Queens headquarters to look inside the intensive operation."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "ednie.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Spectator is one of approximately 100 publications produced at Stellar Printing. The company serves a wide variety of publications—dailies, monthlies, and periodicals—and has printed papers in as many as 27 languages. But Ednie does not read the papers he prints, or any others for that matter. It’s not personal, he explains: If he notices a printing error while leafing through a paper in the morning, it gives him a heart attack."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "onlinelayout.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "ednie-talking.jpg",
+              "caption": "",
+              "credit": "Hannah Yanover / Deputy Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Instead of focusing on the words, Ednie concentrates on every other step of production. It all begins with turning digital layouts into physical plates. Once upon a time, the front of the factory was a darkroom, where a giant black-and-white camera shot each page, creating a negative that would then be developed. Today, the room is filled with computers, and colorized layouts are converted digitally into grayscale."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "ednie-walking.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "birch-paper.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Besides the move to plate digitization, the biggest change has been how the raw materials are handled. Rolls of paper weighing 800 to 1,000 pounds now move throughout the factory on forklifts. When Ednie first started, printers would balance atop them, walking and rolling the cylinders across the floor in a remarkably dangerous game of tightrope. Unlike the printing presses of papers like The New York Times, nearly everything else at Stellar Printing still relies on manual labor."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "work-black-white.jpg",
+              "caption": "",
+              "credit": "Hannah Yanover / Deputy Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "crumpled-paper.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "The science of a printing press largely depends on a simple principle: Oil repels water. Every plate is treated with water-based solutions, leaving dry only the areas where oil-based ink will stick. It’s a science, but one subject to trial and error. Every week, when Spectator is printed, the first several hundred copies are discarded."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "newspaper-color.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "printing-inaction.jpg",
+              "caption": "",
+              "credit": "Hannah Yanover / Deputy Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Printing 50,000 copies of a paper takes close to two hours. Once the plates are properly treated and the machines begin printing in earnest, Spectator’s printing finishes in just five minutes."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "crisp-newspaper.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "usps.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Printing the paper is just one step in a long laundry list of printing and packaging tasks. Binding spines, inserting leaflets, and packaging and delivering the papers are all part of the post-print duties—and are the only areas of the factory where women work, a departure from the entirely male press floor."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "ink-machine.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "ink-buckets.jpg",
+              "caption": "",
+              "credit": "Hannah Yanover / Deputy Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Walking through the factory is an ink liability: no one can escape the place without encountering the scent of ammonia or the splattered vats of primary colors everywhere. It’s a reality that Ednie is largely immune to. He has, after all, spent his entire life in printing factories, first starting work at age 15."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "spec-infocus.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "stark.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "It’s a distinct family operation. In the 1990s, every midlevel supervisor at Stellar Printing had children within three years of one another, prompting warehouse barbecues and the sight of kids racing through the factory."
+          },
+          {
+            "type": "text",
+            "value": "When COVID-19 hit, devastating the publishing industry, Ednie fought to keep the company afloat. Still, the future of the print paper remains uncertain."
+          },
+          {
+            "type": "text",
+            "value": "Until 2014, Spectator ran print five times a week. In an attempt to budget and adapt to a rapidly digitizing world, Spectator switched to printing weekly, with additional semester issues of its magazine, The Eye."
+          },
+          {
+            "type": "text",
+            "value": "Though Ednie has devoted his life to print—a commitment that has made him an expert on the Jewish holiday calendar despite being an atheist, among other things—he’s the first to acknowledge that print may not translate into the next generation of journalism."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "dramatic.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "“I’m 53 years old. I’m going to make it to retirement,” he lamented. “If I had a child who wanted to get into print I would probably—I don’t say that it’s going to go away, but if your company goes under it might not be easy to find another.”"
+          },
+          {
+            "type": "text",
+            "value": "For now, though, every Thursday morning in the heart of Long Island City, print continues."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "fourpres.jpg",
+              "caption": "",
+              "credit": "Audrea Chen / Photo Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "<i>Managing Editor of </i>The Eye <i>Maya Henry can be contacted at </i><a href=\"mailto:maya.henry@columbiaspectator.com\"><i>maya.henry@columbiaspectator.com</i></a><i>. </i><i>Follow Spectrum on </i><a href=\"https://www.instagram.com/cuspectrum/\"><i>X</i></a><i> </i><a href=\"https://twitter.com/cuspectrum?lang=en\"><i>@CUSpectrum</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Photo Editor Audrea Chen</i> <i>can be contacted at </i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>audrea.chen@columbiaspectator.com</i></a><i>. </i><i>Follow Spectrum on </i><a href=\"https://www.instagram.com/cuspectrum/\"><i>X</i></a><i> </i><a href=\"https://twitter.com/cuspectrum?lang=en\"><i>@CUSpectrum</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy Editor Hannah Yanover can be contacted at </i><a href=\"mailto:hannah.yanover@columbiaspectator.com\"><i>hannah.yanover@columbiaspectator.com</i></a><i>. </i><i>Follow Spectrum on </i><a href=\"https://www.instagram.com/cuspectrum/\"><i>X</i></a><i> </i><a href=\"https://twitter.com/cuspectrum?lang=en\"><i>@CUSpectrum</i></a><i>. </i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "A trip to Spectator’s printing press",
+        "dek": "After the city submitted a land use application on Feb. 13, avoiding the public’s input, community members urged the City Council to remove it—and they did.",
+        "date": "February 19, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/maya-henry/\">Maya Henry</a>, <a href=\"https://www.columbiaspectator.com/contributors/audrea-chen/\">Audrea Chen</a>, <a href=\"https://www.columbiaspectator.com/contributors/hannah-yanover/\">Hannah Yanover</a>",
+        "byline2": "Web Design by <a href=\"https://www.columbiaspectator.com/contributors/alison-chiu/\">Alison Chiu</a>",
+        "cover_asset": "",
+        "cover_caption": "",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
         "USE_COVER_HED": false,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1bjKoXf8VWF-qc0aXkjrn3h3ApItkld7zTY9C_9y5-D4/edit?usp=sharing"
       }
     }
   }
